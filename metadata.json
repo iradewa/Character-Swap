@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Photo Character Swap",
+  "description": "An application that allows users to swap characters in a photo with a reference character using AI. Users can upload a main photo, a reference photo, select a character to replace, and Gemini will generate a new image with the character swapped, adjusting for lighting and facial features to look natural.",
+  "requestFramePermissions": []
+}
